@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My CSS Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <ul class="topnav" id="dropdownClick" >
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="topnav-right"><a href="#signup">Sign Up</a></li>
+                <li class="topnav-right"><a href="#signin">Sign In</a></li>
+                <li class="dropdownIcon"><a href="javascript:void(0);" onclick="dropdownMenu()">&#9776;</a></li>
+            </ul>
+        </nav>
+        
+        <div class="container" id="section-1-gradient">
+        <div class="row">
+            <div class="col-6">
+             <div class="leftSide-col">
+                <h1 class="large">CRAZY WEBSITE</h1>
+                <h1 class="large">MADE FOR DEVELOPERS</h1>
+             </div>
+             <form> 
+                <div class="leftSide-col">
+                    <h2>Username:</h2>
+                    <input class="inputbox" name="Username" type="text" placeholder="Username">
+                    <h2>Password:</h2>
+                     <input class="inputbox" name="Password" type="password" placeholder="Password">
+                </div>
+            </form>
+            </div>
+            <div class="col-6">
+            <div class="rightSide-col"> 
+                <div class="videoConatiner">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/55BS8QO5C9o?si=8kxP9VinpoSoiBSl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        <header>
+            <h1 class="section2Header">The standard of Awesomeness</h1>
+        </header> 
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <div class="box">
+                      <div class="icon">
+                        <img src="fer.png" alt="" height="80px" width="100px">
+                      </div>
+                        <label >Chat with me</label>
+                        <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="box">
+                      <div class="icon">
+                        <img src="fer.png" alt="" height="80px" width="100px">
+                      </div>
+                        <label >Learn to code</label>
+                        <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="box">
+                      <div class="icon"> 
+                        <img src="fer.png" alt="" height="80px" width="100px">
+                      </div>
+                        <label >Build an empire</label>
+                        <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                 <button class="learnMore">Learn More</button>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="container">
+            <div class="row">
+            <div class="col-7">
+              <article>
+                <p>Overthinking fills the mind with unnecessary noise and takes away the calm of the present moment. Life, like nature, flows naturally when we stop trying to control everything. Not every thought deserves attention, and not every worry needs an answer. By learning to let go, breathe, and trust the process, we allow peace to return and clarity to grow within us.</p>
+              </article>
+            </div>
+            <div class="col-5">
+                <div class="slopeIcon">
+                    <img src="over.png" alt="">
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <footer class="footsy">
+            <div class="row">
+                <div class="col-3 mobileStack">
+             <h1>Company</h1>
+             <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Careers</li> 
+             </ul> 
+                </div>
+                <div class="col-3 mobileStack">
+             <h1>Company</h1>
+             <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Careers</li> 
+             </ul> 
+                </div>
+                <div class="col-3 mobileStack">
+             <h1>Company</h1>
+             <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Careers</li> 
+             </ul> 
+                </div>
+                <div class="col-3 mobileStack">
+             <h1>Company</h1>
+             <ul>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Careers</li> 
+             </ul> 
+                </div>
+            </div>
+        </footer>
+     <script>
+      function dropdownMenu(){
+        var x =document.getElementById("dropdownClick");
+        if(x.className === "topnav") {
+            x.className += " responsive"; 
+            /*change topnav to topnav.responsive*/
+        }
+        else{
+            x.className = "topnav";
+        }
+      }
+     </script>
+    </body>
+</html>
